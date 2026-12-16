@@ -3,8 +3,8 @@
 from pathlib import Path
 
 LINE = (
-    "I hit snooze because my dream was mid-heist and the getaway "
-    "driver doesn't abandon the crew at the vault."
+    "My alarm tried to snitch mid-heist, so I snoozed it — no getaway "
+    "driver ditches the crew for a 9 a.m. standup."
 )
 
 
